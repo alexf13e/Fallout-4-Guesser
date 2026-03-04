@@ -14,21 +14,6 @@ window.onload = () => {
     document.getElementById("dvBackground").style.backgroundImage = "url('./assets/f4gimages/img_" + imNum + ".webp'";
 };
 
-function importData()
-{
-    let data = prompt("Please enter the data in the box. This will overwrite any existing data.");
-    try
-    {
-        JSON.parse(data);
-    }
-    catch
-    {
-        alert("Data format is incorrect. Please only enter data which was exported from the game.")
-    }
-
-    localStorage.setItem("fallout4guesser", data);
-}
-
 function exportData()
 {
     let ls = localStorage.getItem("fallout4guesser");
