@@ -11,8 +11,6 @@ const ctxToggle = cnvTogglePip.getContext("2d");
 const dvPipboy = document.getElementById("dvPipboy");
 const dvPBNav = document.getElementById("dvPBNav");
 
-const pLoadingProgress = document.getElementById("pLoadingProgress");
-
 //These elements are always shown when their screen/parent div are shown
 const ms1 = document.getElementById("ms1");
 const ms2 = document.getElementById("ms2");

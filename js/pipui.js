@@ -45,30 +45,28 @@ imNavRadio.onload = () => checkLoadedImages();
 imRad.onload = () => checkLoadedImages();
 imDif.onload = () => checkLoadedImages();
 
-imToggle.load("./assets/pip/pipOutline.png");
-imNavStats.load("./assets/pip/navStat.png")
-imNavInv.load("./assets/pip/navInv.png");
-imNavData.load("./assets/pip/navData.png");
-imNavMap.load("./assets/pip/navMap.png");
-imNavRadio.load("./assets/pip/navRadio.png");
-imRad.load("./assets/pip/rad.png");
-imDif.load("./assets/pip/dif.png");
-
-let pipboyImageProgressInterval = window.setInterval(updatePipboyLoadingProgress, 500);
+imToggle.src = "./assets/pip/pipOutline.png";
+imNavStats.src = "./assets/pip/navStat.png";
+imNavInv.src = "./assets/pip/navInv.png";
+imNavData.src = "./assets/pip/navData.png";
+imNavMap.src = "./assets/pip/navMap.png";
+imNavRadio.src = "./assets/pip/navRadio.png";
+imRad.src = "./assets/pip/rad.png";
+imDif.src = "./assets/pip/dif.png";
 
 switch (getLocalStorage("screenType"))
 {
     case "dirt2":
-        imPipboy.load("./assets/pip/pipboyfdirt.png");
+        imPipboy.src = "./assets/pip/pipboyfdirt.png";
         break;
     
     case "clean":
-        imPipboy.load("./assets/pip/pipboyclean.png");
+        imPipboy.src = "./assets/pip/pipboyclean.png";
         break;
 
     case "dirt1":
     default:
-        imPipboy.load("./assets/pip/pipboyndirt.png");
+        imPipboy.src = "./assets/pip/pipboyndirt.png";
         break;
 }
 
@@ -88,21 +86,11 @@ function checkLoadedImages()
     loadedCount++;
     if (loadedCount >= 8)
     {
-        window.clearInterval(pipboyImageProgressInterval);
-        pLoadingProgress.style.display = "none";
         dvPipboy.style.display = "block";
         pipNavChange("inv");
         pipDraw();
         pipSetVisible(true);
     }
-}
-
-function updatePipboyLoadingProgress()
-{
-    let progress = (imToggle.completedPercentage + imPipboy.completedPercentage +
-        imNavInv.completedPercentage + imNavData.completedPercentage + imNavMap.completedPercentage +
-        imNavRadio.completedPercentage + imRad.completedPercentage + imDif.completedPercentage) / 8;
-    pLoadingProgress.innerHTML = "Loading Pipboy: " + parseInt(progress) + "%";
 }
 
 function pipToggleVisible()

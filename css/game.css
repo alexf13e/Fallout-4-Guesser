@@ -341,12 +341,6 @@ ul
     text-align: center;
 }
 
-#pLoadingProgress
-{
-    font-family: 'Roboto Condensed', sans-serif;
-    text-shadow: 0 0 5px black;
-}
-
 #roundResults
 {
     -webkit-user-select: text;
