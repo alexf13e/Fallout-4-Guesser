@@ -104,32 +104,12 @@ select > option
     z-index: -1;
 }
 
-#dvMenu
-{
-    position: absolute;
-    left: 10%;
-    width: calc(max(30vmin, 400px));
-    top: 10%;
-
-    display: grid;
-    gap: 1vh 0;
-}
-
-#dvMenuBorder
-{
-    left: 10%;
-    width: calc(max(30vmin, 400px));
-    top: 10%;
-    bottom: 10%;
-}
-
 #dvInfo
 {
     position: absolute;
-    right: 10%;
-    width: 35%;
+    left: 32.5%;
     top: 10%;
-    bottom: 10%;
+    width: 35%;
 
     font-size: large;
     overflow: auto;
@@ -137,22 +117,9 @@ select > option
 
 #dvInfoBorder
 {
-    right: 10%;
-    width: 35%;
+    left: 32.5%;
     top: 10%;
-    bottom: 10%;
-}
-
-#dvOptions
-{
-    display: none;
-    position: relative;
-    padding-left: 1.5%;
-    width: 100%;
-
-    grid-template-rows: 1fr 1fr;
-    grid-template-columns: auto minmax(0, 1fr);
-    gap: 0 5%;
+    width: 35%;
 }
 
 #hMainTitle
