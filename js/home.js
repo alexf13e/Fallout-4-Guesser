@@ -17,6 +17,12 @@ window.onload = () => {
 function exportData()
 {
     let ls = localStorage.getItem("fallout4guesser");
+    if (ls == null)
+    {
+        alert("No data to export");
+        return;
+    }
+
     navigator.clipboard.writeText(ls)
         .then(() => {
             alert("Data successfully copied to clipboard");
